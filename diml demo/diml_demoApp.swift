@@ -11,7 +11,7 @@ import SwiftUI
 struct diml_demoApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            CalendarView()
         }
     }
 }
